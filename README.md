@@ -1,166 +1,78 @@
 # Second Brain System
 
-Welcome to your organized second brain! This system uses the PARA Method to help you manage all your digital information effectively.
-
-## 🗂️ Directory Structure
-
-```
-second-brain/
-├── PARA/                      # Main organization system
-│   ├── 1-Projects/           # Active projects with deadlines
-│   ├── 2-Areas/              # Ongoing responsibilities
-│   ├── 3-Resources/          # Reference materials
-│   └── 4-Archives/           # Completed/inactive items
-├── Scripts/                   # Utility and automation scripts
-│   ├── automation/
-│   ├── utilities/
-│   └── data-processing/
-├── .cursor/                   # Cursor AI configuration
-│   └── rules/                # AI assistant rules
-│       ├── me.mdc           # Personal information template
-│       └── para.mdc         # PARA method guidelines
-└── README.md                  # This file
-```
+A template for building your personal second brain using the PARA Method - a simple, proven system for organizing all your digital information.
 
 ## 🚀 Quick Start
 
-1. **Fill out your personal information**:
-   - Edit `.cursor/rules/me.mdc` with your details
-   - This helps AI assistants provide personalized help
+1. **Setup your profile**: Copy `.cursor/rules/me.mdc.sample` to `me.mdc` and fill in your details
+2. **Start organizing**: Add your projects, areas, resources, and archives
+3. **Let AI help**: Cursor will automatically organize content using PARA rules
 
-2. **Start capturing**:
-   - New tasks/ideas → Projects or Areas
-   - Reference material → Resources
-   - Completed work → Archives
+## 📂 The PARA Method
 
-3. **Use the decision framework**:
-   - Is it actionable with a deadline? → **Projects**
-   - Is it an ongoing responsibility? → **Areas**
-   - Is it reference material? → **Resources**
-   - Is it completed/inactive? → **Archives**
+PARA is a universal system for organizing digital information created by Tiago Forte. It stands for:
 
-## 📋 PARA Categories Explained
+- **Projects** - Things you're actively working on with a deadline
+- **Areas** - Ongoing responsibilities to maintain
+- **Resources** - Topics of interest for future reference  
+- **Archives** - Inactive items from the other categories
 
-### 1️⃣ Projects
-Current initiatives with specific outcomes:
-- Website Redesign
-- Learn Spanish
-- Quarterly Report
-- New Product Launch
+The key principle: **Organize by actionability, not by subject**. Instead of folders like "Marketing" or "Design", organize by what you're actively doing.
 
-### 2️⃣ Areas
-Ongoing responsibilities to maintain:
-- Health
-- Finances
-- Career
-- Family
-- Personal Development
-
-### 3️⃣ Resources
-Topics of interest for future reference:
-- Productivity tips
-- Industry research
-- Book notes
-- Templates
-
-### 4️⃣ Archives
-Inactive items from other categories:
-- Completed projects
-- Past responsibilities
-- Outdated resources
-
-## 🔧 Scripts Folder
-
-Store your automation and utility scripts here:
-- `automation/` - Workflow automation scripts
-- `utilities/` - Helper scripts for maintenance
-- `data-processing/` - Data transformation scripts
+👉 **[Learn more about PARA](https://fortelabs.com/blog/para/)** - Read Tiago Forte's comprehensive guide
 
 ## 🤖 Cursor Rules
 
-The `.cursor/rules/` folder contains:
-- **me.mdc**: Your personal profile for AI context
-- **para.mdc**: PARA implementation rules (always include this)
+The `.cursor/rules/` folder contains configuration for AI assistants:
+
+**Shareable Rules** (committed to git):
+- `para.mdc` - PARA organization principles that ensure content goes in the right folder
+- `me.mdc.sample` - Template for personal information
+
+**Personal Rules** (gitignored):
+- `me.mdc` - Your personal profile and preferences
+- `personal/` - Private rules and configurations that stay on your machine
+
+This separation lets you share the template publicly while keeping your personal information private.
 
 ## 📝 Best Practices
 
-1. **Weekly Reviews**:
-   - Archive completed projects
-   - Update active project status
-   - Clean up resources
+### Weekly Review
+- Archive completed projects
+- Update active project status
+- Clean up resources
 
-2. **File Naming**:
-   - Use dates: `2024-01-15-meeting-notes.md`
-   - Be descriptive: `website-redesign-mockups.fig`
-   - Stay consistent
+### File Naming
+- Use dates: `2024-01-15-meeting-notes.md`
+- Be descriptive: `website-redesign-mockups.fig`
+- Stay consistent
 
-3. **Keep it Simple**:
-   - Don't over-categorize
-   - When in doubt, put it in Resources
-   - Focus on actionability, not perfection
-
-## 🎯 Key Principle
-
-**Organize by actionability, not by subject!**
-
-Instead of creating folders like "Marketing" or "Design", organize by:
-- What you're actively working on (Projects)
-- What you need to maintain (Areas)
-- What might be useful (Resources)
-
-## 🔄 Maintenance Schedule
-
-- **Daily**: Add new items to appropriate PARA folder
-- **Weekly**: Review projects, archive completed items
-- **Monthly**: Clean up Resources, reorganize if needed
-- **Quarterly**: Major cleanup and restructuring
-
-## 📚 Additional Resources
-
-- [The PARA Method](https://fortelabs.com/blog/para/) - Original article by Tiago Forte
-- [Building a Second Brain](https://www.buildingasecondbrain.com/) - Complete methodology
+### Keep It Simple
+- Don't over-categorize
+- When in doubt, put it in Resources
+- Focus on actionability, not perfection
 
 ## 🔌 Suggested MCP Servers
 
-Enhance your second brain with these Model Context Protocol (MCP) servers that integrate with AI assistants:
+Enhance your second brain with Model Context Protocol servers:
 
-### 📧 Google Workspace MCP
-**Repository**: [google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp)
+### 📧 [Google Workspace MCP](https://github.com/taylorwilsdon/google_workspace_mcp)
+Control Gmail, Calendar, Drive, Docs, Tasks, and more. Perfect for integrating your Google ecosystem with PARA.
 
-Control your entire Google Workspace from your second brain:
-- **Gmail**: Send, search, and manage emails
-- **Google Calendar**: Create events, check availability, manage schedules
-- **Google Drive**: Upload, organize, and search files
-- **Google Docs/Sheets/Slides**: Create and edit documents
-- **Google Tasks**: Manage todo lists and tasks
-- **Google Forms**: Create surveys and collect responses
-- **Google Chat**: Send messages and collaborate
+### 🍎 [Apple MCP](https://github.com/supermemoryai/apple-mcp)
+Native macOS integration for Apple users. Control system functions and Apple apps from your second brain.
 
-Perfect for integrating your second brain with your existing Google ecosystem. Automatically organize emails into PARA folders, sync calendar events with projects, and maintain resources in Google Drive.
+### Integration Example
+- Pull important emails → `PARA/1-Projects/[project]/communications/`
+- Sync calendar events → Track project deadlines
+- Archive completed docs → `PARA/4-Archives/Completed-Projects/`
 
-### 🍎 Apple MCP
-**Repository**: [apple-mcp](https://github.com/supermemoryai/apple-mcp)
+## 📚 Resources
 
-Native Apple ecosystem integration for Mac users:
-- **macOS Integration**: System-level controls and automation
-- **Apple Apps**: Integrate with native Apple applications
-- **Shortcuts**: Trigger Apple Shortcuts from your second brain
-- **System Information**: Access device and system data
-
-Ideal for Mac users who want to connect their second brain with Apple's ecosystem, enabling seamless workflow automation and system integration.
-
-### 🚀 How to Use MCP Servers
-
-1. **Install in Cursor/Claude Desktop**: Add the MCP server configuration to your AI assistant settings
-2. **Connect to Second Brain**: Configure the servers to work within your PARA structure
-3. **Automate Workflows**: Create scripts in the Scripts folder that leverage MCP capabilities
-4. **Maintain Organization**: Ensure all data pulled from these services goes into appropriate PARA folders
-
-Example workflow:
-- Use Google Workspace MCP to pull important emails into `PARA/1-Projects/[project-name]/communications/`
-- Sync Google Calendar events to track project deadlines
-- Archive completed Google Docs to `PARA/4-Archives/Completed-Projects/`
+- [The PARA Method](https://fortelabs.com/blog/para/) - Original article by Tiago Forte
+- [Building a Second Brain](https://www.buildingasecondbrain.com/) - Complete methodology
+- [SETUP.md](SETUP.md) - Detailed setup instructions
 
 ---
 
-*Remember: The goal is not perfect organization, but having a system that helps you get things done!*
+*The goal is not perfect organization, but having a system that helps you get things done!*
