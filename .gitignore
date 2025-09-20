@@ -1,0 +1,81 @@
+# Personal and private files
+.env
+.env.local
+client_secret.json
+token.json
+*.token
+*.credentials
+.credentials/
+
+# Personal Cursor rules (keep the sample)
+.cursor/rules/personal/
+
+# PARA Content - Ignore everything except structure and README files
+# This allows the folder structure to be committed while keeping content private
+PARA/1-Projects/*
+!PARA/1-Projects/README.md
+PARA/2-Areas/*
+!PARA/2-Areas/README.md
+PARA/3-Resources/*
+!PARA/3-Resources/README.md
+PARA/4-Archives/*
+!PARA/4-Archives/README.md
+
+# Scripts content (you may want to share some scripts later)
+Scripts/automation/*
+!Scripts/automation/README.md
+Scripts/utilities/*
+!Scripts/utilities/README.md
+Scripts/data-processing/*
+!Scripts/data-processing/README.md
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+*.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+tmp/
+temp/
+
+# Private notes and drafts
+*-private.*
+*-personal.*
+*-draft.*
+private/
+personal/
+drafts/

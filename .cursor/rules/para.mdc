@@ -1,0 +1,363 @@
+---
+alwaysApply: true
+---
+
+# PARA Method Guidelines for Second Brain
+
+## Overview
+The PARA Method is the core organizational system for this second brain. **ALL files and content generated must be organized into one of the four PARA folders**. This is non-negotiable and should be applied consistently.
+
+## The Four Categories
+
+### 1. Projects (PARA/1-Projects/)
+**Definition**: Things you're actively working on with a specific outcome and deadline.
+
+**Characteristics**:
+- Has a clear end goal
+- Time-bound (usually completed within weeks/months)
+- Requires multiple tasks to complete
+- Currently active and receiving regular attention
+
+**Examples**:
+- Website redesign
+- Product launch
+- Research report
+- Home renovation
+- Learning a specific skill
+
+**File Naming Convention**: 
+```
+[YYYY-MM-DD]-[project-name]/
+```
+
+### 2. Areas (PARA/2-Areas/)
+**Definition**: Ongoing responsibilities to maintain over time.
+
+**Characteristics**:
+- No specific end date
+- Require continuous attention
+- Standards to maintain rather than outcomes to achieve
+- Represent your roles and responsibilities
+
+**Examples**:
+- Health & Fitness
+- Finances
+- Career Development
+- Family
+- Home Maintenance
+- Team Management
+
+**Organization**: Create subfolders for different aspects of each area.
+
+### 3. Resources (PARA/3-Resources/)
+**Definition**: Topics of ongoing interest that might be useful in the future.
+
+**Characteristics**:
+- Reference material
+- Not tied to a specific project or area
+- Information you want to keep "just in case"
+- Learning materials and research
+
+**Examples**:
+- Industry trends
+- Technology documentation
+- Book notes
+- Course materials
+- How-to guides
+- Templates and frameworks
+
+**Organization**: Group by topic or theme for easy retrieval.
+
+### 4. Archives (PARA/4-Archives/)
+**Definition**: Inactive items from the other three categories.
+
+**Characteristics**:
+- Completed projects
+- Inactive areas of responsibility
+- Resources no longer relevant
+- Still valuable for future reference
+
+**When to Archive**:
+- Project is completed or cancelled
+- Area is no longer a responsibility
+- Resource is outdated but might have historical value
+
+## Decision Framework
+
+### Where Does This File Belong?
+
+Ask these questions in order:
+
+1. **Is this related to something I'm working on right now with a specific deadline?**
+   - YES → Projects
+   - NO → Continue to #2
+
+2. **Is this related to an ongoing responsibility in my life or work?**
+   - YES → Areas
+   - NO → Continue to #3
+
+3. **Is this something I might want to reference in the future?**
+   - YES → Resources
+   - NO → Continue to #4
+
+4. **Is this something that was active but is now complete or inactive?**
+   - YES → Archives
+   - NO → Consider if you really need to keep it
+
+## Implementation Rules
+
+### For AI Assistants and Scripts
+
+1. **Always determine PARA placement first** before creating any file
+2. **Never create files outside the PARA structure** (except Scripts and cursor-rules)
+3. **When in doubt, default to Resources** - it's easier to promote to Projects/Areas later
+4. **Use descriptive folder and file names** that make content discoverable
+5. **Maintain the folder hierarchy** - don't create deep nested structures
+
+### File Organization Best Practices
+
+1. **Projects**: 
+   - Create a dedicated folder for each project
+   - Include all related files, notes, and resources
+   - Add a README.md with project objectives and status
+
+2. **Areas**:
+   - Keep templates and recurring checklists here
+   - Maintain a log or journal for ongoing tracking
+   - Store SOPs and guidelines
+
+3. **Resources**:
+   - Tag or categorize for easy searching
+   - Include source attribution
+   - Date-stamp when relevant
+
+4. **Archives**:
+   - Maintain original folder structure
+   - Add completion date to folder name
+   - Include a summary of outcomes/learnings
+
+## Regular Maintenance
+
+### Weekly Review
+- Move completed projects to Archives
+- Promote resources to active projects if needed
+- Check if any areas need attention
+
+### Monthly Review
+- Clean up Resources folder
+- Archive outdated materials
+- Reorganize if categories are getting cluttered
+
+### Quarterly Review
+- Assess if areas are still relevant
+- Bulk archive old projects
+- Refine folder structure if needed
+
+## Integration with Other Systems
+
+### Scripts Folder
+- Automation scripts should reference PARA paths
+- Scripts that generate content must place output in appropriate PARA folder
+- Utility scripts for PARA maintenance go in Scripts/utilities/
+
+### Cursor Rules
+- This file should always be included in AI context
+- Ensures consistent organization across all AI-generated content
+- Updates to PARA method should be reflected here
+
+## Key Principle: Actionability Over Subject
+
+**Traditional Organization** (What to avoid):
+- ❌ By subject: "Marketing", "Psychology", "Business"
+- ❌ By format: "PDFs", "Images", "Documents"  
+- ❌ By source: "From John", "Downloads", "Email Attachments"
+
+**PARA Organization** (What to do):
+- ✅ By actionability: Active project vs. Ongoing area vs. Future resource
+- ✅ By commitment level: What you're doing now vs. maintaining vs. might need
+- ✅ By time horizon: Current vs. Ongoing vs. Someday/Maybe
+
+---
+
+## Remember: Every File Has a Home in PARA
+
+If you're creating, downloading, or generating any content for this second brain, it MUST go into one of the four PARA folders. No exceptions. This discipline ensures your second brain remains organized, searchable, and actionable.# PARA Method Guidelines for Second Brain
+
+## Overview
+The PARA Method is the core organizational system for this second brain. **ALL files and content generated must be organized into one of the four PARA folders**. This is non-negotiable and should be applied consistently.
+
+## The Four Categories
+
+### 1. Projects (PARA/1-Projects/)
+**Definition**: Things you're actively working on with a specific outcome and deadline.
+
+**Characteristics**:
+- Has a clear end goal
+- Time-bound (usually completed within weeks/months)
+- Requires multiple tasks to complete
+- Currently active and receiving regular attention
+
+**Examples**:
+- Website redesign
+- Product launch
+- Research report
+- Home renovation
+- Learning a specific skill
+
+**File Naming Convention**: 
+```
+[YYYY-MM-DD]-[project-name]/
+```
+
+### 2. Areas (PARA/2-Areas/)
+**Definition**: Ongoing responsibilities to maintain over time.
+
+**Characteristics**:
+- No specific end date
+- Require continuous attention
+- Standards to maintain rather than outcomes to achieve
+- Represent your roles and responsibilities
+
+**Examples**:
+- Health & Fitness
+- Finances
+- Career Development
+- Family
+- Home Maintenance
+- Team Management
+
+**Organization**: Create subfolders for different aspects of each area.
+
+### 3. Resources (PARA/3-Resources/)
+**Definition**: Topics of ongoing interest that might be useful in the future.
+
+**Characteristics**:
+- Reference material
+- Not tied to a specific project or area
+- Information you want to keep "just in case"
+- Learning materials and research
+
+**Examples**:
+- Industry trends
+- Technology documentation
+- Book notes
+- Course materials
+- How-to guides
+- Templates and frameworks
+
+**Organization**: Group by topic or theme for easy retrieval.
+
+### 4. Archives (PARA/4-Archives/)
+**Definition**: Inactive items from the other three categories.
+
+**Characteristics**:
+- Completed projects
+- Inactive areas of responsibility
+- Resources no longer relevant
+- Still valuable for future reference
+
+**When to Archive**:
+- Project is completed or cancelled
+- Area is no longer a responsibility
+- Resource is outdated but might have historical value
+
+## Decision Framework
+
+### Where Does This File Belong?
+
+Ask these questions in order:
+
+1. **Is this related to something I'm working on right now with a specific deadline?**
+   - YES → Projects
+   - NO → Continue to #2
+
+2. **Is this related to an ongoing responsibility in my life or work?**
+   - YES → Areas
+   - NO → Continue to #3
+
+3. **Is this something I might want to reference in the future?**
+   - YES → Resources
+   - NO → Continue to #4
+
+4. **Is this something that was active but is now complete or inactive?**
+   - YES → Archives
+   - NO → Consider if you really need to keep it
+
+## Implementation Rules
+
+### For AI Assistants and Scripts
+
+1. **Always determine PARA placement first** before creating any file
+2. **Never create files outside the PARA structure** (except Scripts and cursor-rules)
+3. **When in doubt, default to Resources** - it's easier to promote to Projects/Areas later
+4. **Use descriptive folder and file names** that make content discoverable
+5. **Maintain the folder hierarchy** - don't create deep nested structures
+
+### File Organization Best Practices
+
+1. **Projects**: 
+   - Create a dedicated folder for each project
+   - Include all related files, notes, and resources
+   - Add a README.md with project objectives and status
+
+2. **Areas**:
+   - Keep templates and recurring checklists here
+   - Maintain a log or journal for ongoing tracking
+   - Store SOPs and guidelines
+
+3. **Resources**:
+   - Tag or categorize for easy searching
+   - Include source attribution
+   - Date-stamp when relevant
+
+4. **Archives**:
+   - Maintain original folder structure
+   - Add completion date to folder name
+   - Include a summary of outcomes/learnings
+
+## Regular Maintenance
+
+### Weekly Review
+- Move completed projects to Archives
+- Promote resources to active projects if needed
+- Check if any areas need attention
+
+### Monthly Review
+- Clean up Resources folder
+- Archive outdated materials
+- Reorganize if categories are getting cluttered
+
+### Quarterly Review
+- Assess if areas are still relevant
+- Bulk archive old projects
+- Refine folder structure if needed
+
+## Integration with Other Systems
+
+### Scripts Folder
+- Automation scripts should reference PARA paths
+- Scripts that generate content must place output in appropriate PARA folder
+- Utility scripts for PARA maintenance go in Scripts/utilities/
+
+### Cursor Rules
+- This file should always be included in AI context
+- Ensures consistent organization across all AI-generated content
+- Updates to PARA method should be reflected here
+
+## Key Principle: Actionability Over Subject
+
+**Traditional Organization** (What to avoid):
+- ❌ By subject: "Marketing", "Psychology", "Business"
+- ❌ By format: "PDFs", "Images", "Documents"  
+- ❌ By source: "From John", "Downloads", "Email Attachments"
+
+**PARA Organization** (What to do):
+- ✅ By actionability: Active project vs. Ongoing area vs. Future resource
+- ✅ By commitment level: What you're doing now vs. maintaining vs. might need
+- ✅ By time horizon: Current vs. Ongoing vs. Someday/Maybe
+
+---
+
+## Remember: Every File Has a Home in PARA
+
+If you're creating, downloading, or generating any content for this second brain, it MUST go into one of the four PARA folders. No exceptions. This discipline ensures your second brain remains organized, searchable, and actionable.

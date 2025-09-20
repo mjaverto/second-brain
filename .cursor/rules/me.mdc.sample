@@ -1,0 +1,86 @@
+<!-- Copy this file to .cursor/rules/personal/ , remove the .sample in filename, and fill in the placeholders with your actual information. -->
+
+# Personal Information Template
+
+## Basic Information
+- **Full Name**: [Your Name]
+- **Professional Title**: [Your Current Role/Title]
+- **Location**: [City, State/Country]
+- **Time Zone**: [Your Time Zone]
+
+## Contact Information
+- **Email**: [Your Email]
+- **LinkedIn**: [Your LinkedIn URL]
+- **GitHub**: [Your GitHub Profile]
+- **Website/Portfolio**: [Your Website]
+- **Twitter/X**: [@handle]
+
+## Professional Background
+### Current Role
+- **Company**: [Current Company]
+- **Position**: [Your Position]
+- **Duration**: [Start Date - Present]
+- **Key Responsibilities**: 
+  - [Responsibility 1]
+  - [Responsibility 2]
+  - [Responsibility 3]
+
+### Previous Experience
+- [Previous Role 1] at [Company] (Years)
+- [Previous Role 2] at [Company] (Years)
+
+## Skills & Expertise
+### Technical Skills
+- **Programming Languages**: [e.g., Python, JavaScript, etc.]
+- **Frameworks & Tools**: [e.g., React, Docker, etc.]
+- **Databases**: [e.g., PostgreSQL, MongoDB, etc.]
+- **Cloud Platforms**: [e.g., AWS, Azure, GCP]
+
+### Domain Expertise
+- [Area 1]
+- [Area 2]
+- [Area 3]
+
+## Education
+- **Degree**: [Your Degree]
+- **Institution**: [University/College]
+- **Year**: [Graduation Year]
+- **Relevant Coursework/Certifications**: [List any relevant items]
+
+## Personal Interests & Preferences
+### Working Style
+- **Preferred Working Hours**: [e.g., 9 AM - 5 PM EST]
+- **Communication Preference**: [e.g., Email, Slack, etc.]
+- **Coding Style**: [e.g., Clean code, TDD, etc.]
+
+### Interests & Hobbies
+- [Interest 1]
+- [Interest 2]
+- [Interest 3]
+
+## Current Goals & Projects
+### Professional Goals
+- [Goal 1]
+- [Goal 2]
+
+### Personal Projects
+- [Project 1]: [Brief description]
+- [Project 2]: [Brief description]
+
+## AI Assistant Context
+### Preferred Communication Style
+- [e.g., Concise and technical, Detailed explanations, etc.]
+
+### Common Tasks I Need Help With
+- [Task type 1]
+- [Task type 2]
+- [Task type 3]
+
+### Important Context
+- [Any specific preferences or requirements]
+- [Tools or technologies you frequently use]
+- [Any constraints or limitations to be aware of]
+
+---
+
+*Note: Fill in the placeholders above with your actual information. This template helps AI assistants understand your background and preferences for more personalized assistance.*
